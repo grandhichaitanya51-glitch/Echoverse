@@ -1,0 +1,22 @@
+# EchoVerse — Project TODO
+
+- [x] Babylon.js 3D village world (Echoroot) with dusk bioluminescent art direction
+- [x] Player controller: WASD movement, staff attacks, interaction gating
+- [x] Three NPCs (Elara, Kael, Miren) with billboard portraits and dialogue trees
+- [x] Echo memory/consequence system (choice → echo → consequence)
+- [x] NPC relationship system with persistent memory across conversations
+- [x] Quest "The Broken Echo" with branching stages
+- [x] Meaningful choices with real consequences (trust/betray/save/abandon paths)
+- [x] Shadow Wisp combat encounter in the ruins (5 wisps, contact damage, strikes)
+- [x] Multiple ending outcomes based on choices
+- [x] Echo Summary / "The Echo Ledger" ending screen with full choice recap
+- [x] Server-side AI NPC dialogue via built-in LLM (contextual replies + NPC memory context)
+- [x] Authored dialogue fallback when AI unavailable
+- [x] Save/load persistence (localStorage, auto-save on choice)
+- [x] Main menu with hero art, pause menu, HUD (health, quest, echoes, relationships)
+- [x] Demo autopilot mode (?demo=1) for playthroughs/screenshots
+- [x] Dialogue panel with typing effect and choice runes
+- [x] Echo notification overlays when consequences fire
+- [x] Ambient audio via WebAudio synthesis (village ambience, UI sfx)
+- [x] Custom art: hero, portraits, textures, logo, sprites
+- [x] Vitest suite (auth + npcChat router tests passing)
